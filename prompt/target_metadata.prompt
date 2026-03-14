@@ -1,0 +1,8 @@
+// 我需要统计当期数据库里，不同年龄层的下单数量和下单用户数
+create table if not exists result (
+  age_range varchar(50) comment 统计维度标签，这里主要是指年龄，分为21~30、31~40、41~50、20及以下、51及以上',
+  user_count int comment '用户数（去重）',
+  order_count int comment '订单数'
+)
+comment '订单信息统计表，一行是一个统计维度标签'
+;

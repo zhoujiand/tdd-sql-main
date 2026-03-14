@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS orders (
+    id INTEGER PRIMARY KEY AUTOINCREMENT comment '订单ID',
+    user_id INTEGER comment '用户ID',
+    product TEXT NOT NULL comment '商品名称',
+    quantity INTEGER comment '商品数量',
+    total_price REAL comment '商品总价',
+    order_date TEXT comment '订单日期'
+)
+comment '订单表，一行是一个订单ID'
+;
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT comment '用户ID',
+    name TEXT NOT NULL comment '用户姓名',
+    age INTEGER comment '用户年龄',
+    email TEXT comment '用户邮箱'
+)
+comment '用户表，一行是一个用户ID'
+;
+

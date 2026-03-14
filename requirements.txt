@@ -1,0 +1,4 @@
+# TDD SQL生成系统依赖包
+langchain-openai
+langchain-core
+pandas

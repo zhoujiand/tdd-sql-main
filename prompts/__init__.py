@@ -1,0 +1,4 @@
+# 提示词模块初始化文件
+from prompts.templates import SQL_GENERATION_TEMPLATE, VALIDATION_TEMPLATE
+
+__all__ = ['SQL_GENERATION_TEMPLATE', 'VALIDATION_TEMPLATE']
